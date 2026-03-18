@@ -1,0 +1,6 @@
+{
+    "app": "python3 app.py",
+    "context": {
+        "matplotlib_layer_arn": "arn:aws:lambda:us-west-1:130618649622:layer:matplotlib-layer-py312:1"
+    }
+}

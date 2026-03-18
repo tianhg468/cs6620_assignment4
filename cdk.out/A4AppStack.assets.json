@@ -1,0 +1,90 @@
+{
+  "version": "52.0.0",
+  "files": {
+    "d074af93747f9315b23e5341638e24fa8cba1e30354c9a9bc9caf4466638e5d8": {
+      "displayName": "SizeTrackingFn/Code",
+      "source": {
+        "path": "asset.d074af93747f9315b23e5341638e24fa8cba1e30354c9a9bc9caf4466638e5d8",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-75b67eb4": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "d074af93747f9315b23e5341638e24fa8cba1e30354c9a9bc9caf4466638e5d8.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "168a697588f5c9c5318487e6aea69626cb737e14025ac8ad0eb45a121447cc3b": {
+      "displayName": "LoggingFn/Code",
+      "source": {
+        "path": "asset.168a697588f5c9c5318487e6aea69626cb737e14025ac8ad0eb45a121447cc3b",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-617d6a76": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "168a697588f5c9c5318487e6aea69626cb737e14025ac8ad0eb45a121447cc3b.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "c64705643f60e28fb2c1bddaf948fd569d843423133f5f8b4764f6a16e0f9b62": {
+      "displayName": "CleanerFn/Code",
+      "source": {
+        "path": "asset.c64705643f60e28fb2c1bddaf948fd569d843423133f5f8b4764f6a16e0f9b62",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-481cca75": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "c64705643f60e28fb2c1bddaf948fd569d843423133f5f8b4764f6a16e0f9b62.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "269d0a95be03988ae823c526eb3f062602e07af7349afb475f4552d8572fa8b0": {
+      "displayName": "PlottingFn/Code",
+      "source": {
+        "path": "asset.269d0a95be03988ae823c526eb3f062602e07af7349afb475f4552d8572fa8b0",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-71376638": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "269d0a95be03988ae823c526eb3f062602e07af7349afb475f4552d8572fa8b0.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "6b6e676d1efc517c98b969bb27adbcf6670304ba99f148937b5e87c5b5ed8433": {
+      "displayName": "DriverFn/Code",
+      "source": {
+        "path": "asset.6b6e676d1efc517c98b969bb27adbcf6670304ba99f148937b5e87c5b5ed8433",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-26900c36": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "6b6e676d1efc517c98b969bb27adbcf6670304ba99f148937b5e87c5b5ed8433.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "5894b0bb5e9fd23286cb0764bc65452e6dbad80b8a50503e3749264ca6cecc86": {
+      "displayName": "A4AppStack Template",
+      "source": {
+        "path": "A4AppStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-9d6f3c86": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "5894b0bb5e9fd23286cb0764bc65452e6dbad80b8a50503e3749264ca6cecc86.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
