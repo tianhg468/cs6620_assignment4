@@ -16,14 +16,14 @@ def lambda_handler(event, context):
     s3.put_object(Bucket=BUCKET, Key="assignment1.txt",
                   Body="Empty Assignment 1\n")
     print("Created assignment1.txt (19 B)")
-    time.sleep(2.5)
+    time.sleep(10)
 
     # 2. assignment2.txt → 28 bytes
     #    running_total = 47, Maximum > 20 → alarm → cleaner deletes assignment2.txt
     s3.put_object(Bucket=BUCKET, Key="assignment2.txt",
                   Body="Empty Assignment 2222222222\n")
     print("Created assignment2.txt (28 B)")
-    time.sleep(90)
+    time.sleep(120)
 
     # 3. assignment3.txt → 2 bytes
     #    After cleaner: bucket has assignment1.txt (19)
